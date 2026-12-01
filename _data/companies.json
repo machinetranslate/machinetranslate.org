@@ -32,7 +32,7 @@
         ]
     },
     {
-        "name": "Alexa Translations A.I.",
+        "name": "Apertera",
         "id": "alexa-translations-ai",
         "type": [
             "machine-translation-provider"
@@ -40,7 +40,7 @@
         "location": "Canada",
         "founded": 2002,
         "urls": [
-            "https://alexatranslations.com/",
+            "https://apertera.com/",
             "https://www.crunchbase.com/organization/alexa-translations-a-i"
         ],
         "apis": [
