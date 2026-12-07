@@ -113,11 +113,11 @@
         "self-serve": true
     },
     {
-        "name": "Alexa Translations A.I.",
+        "name": "Apertera",
         "id": "alexa-translations-ai",
         "company": "alexa-translations-ai",
         "urls": [
-            "https://alexatranslations.com/alexa-translations-a-i"
+            "https://apertera.com/services/ai-translations/"
         ],
         "languages": [
             "ar",
@@ -139,8 +139,8 @@
             "government"
         ],
         "stock_api_domains_urls": [
-            "https://alexatranslations.com/financial/",
-            "https://alexatranslations.com/legal/"
+            "https://apertera.com/industries/financial/",
+            "https://apertera.com/industries/legal/"
         ],
         "inputs": [
             "text",
