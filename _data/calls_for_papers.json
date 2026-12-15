@@ -10,6 +10,16 @@
         "calls_for_papers_deadline": "2027-01-10"
     },
     {
+        "name": "StyGenAI 2027",
+        "url": "https://sites.google.com/mail.dcu.ie/workshop-stygenai27/call-for-papers",
+        "calls_for_papers_deadline": "2027-03-07"
+    },
+    {
+        "name": "Science in Your Language 2027",
+        "url": "https://tamtas-project.eu/en/workshops/eamt-2027/",
+        "calls_for_papers_deadline": "2027-03-01"
+    },
+    {
         "name": "EAMT 2027 Workshops",
         "url": "https://www.eamt2027.org/calls/#workshops",
         "calls_for_papers_deadline": "2026-11-10"
