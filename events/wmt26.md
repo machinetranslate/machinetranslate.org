@@ -310,3 +310,50 @@ seo:
 | 15:00 - 15:15 | [Comparing Machine and Human Simultaneous Interpreting](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.30.pdf) <br>Dongpeng PAN, Kilian G. Seeber |
 | 15:15 - 15:30 | [Align, Integrate, and Fire: Efficient Token-Level Alignment for Zero-Shot SpeechLLMs](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.18.pdf) <br>Abderrahmane Issam, Yusuf Can Semerci, Jan Scholtes, Gerasimos Spanakis |
 
+## Results
+
+### General Task
+
+Full results of the shared task: [*Findings of the WMT26 General Machine Translation Shared Task: Contrastive Dynamic Human Evaluation at Scale*](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.48.pdf)
+
+The winners have the highest average score from human evaluation. Constrained systems are open-weight models with fewer than 20B parameters.
+
+The best overall system was **Wayfinder**. The best constrained system was **Lumen**.
+
+#### English →
+
+| Language pair | Winner (all systems) | Winner (constrained) |
+| --- | --- | --- |
+| → Arabic (Egyptian) | Wayfinder | Lumen |
+| → Armenian | Lumen, TRIVE | Lumen |
+| → Belarusian | Gemini 3.1 Pro, TRIVE | Lumen |
+| → Chinese (Simplified) | UvA-MT | Lumen |
+| → Chinese (Traditional) | TRIVE | Lumen |
+| → Czech | Cohere CAT+ | Tiny Aya Global |
+| → Estonian | Wayfinder | Lumen |
+| → German | Wayfinder | Lumen |
+| → Icelandic | Human reference (best system: Gemini 3.1 Pro) | Lumen |
+| → Indonesian | Gemini 3.1 Pro, TRIVE | Lumen |
+| → Japanese | Lumen, Wayfinder | Lumen |
+| → Kazakh | UvA-MT | Lumen |
+| → Korean | Gemini 3.1 Pro | Lumen |
+| → Ladin | Human reference (best system: Grammatist) | LiLa |
+| → Ligurian | Human reference (best system: LiLa) | LiLa |
+| → Northern Sami | Gemini 3.1 Pro | Lumen |
+| → Russian | Dubformer | Lumen |
+| → Thai | Gemini 3.1 Pro | Lumen |
+| → Ukrainian | Gemini 3.1 Pro | Lumen |
+
+#### Czech →
+
+| Language pair | Winner (all systems) | Winner (constrained) |
+| --- | --- | --- |
+| → German | GPT 5.5 | Qingqiu-MT-9B |
+| → Ukrainian | TRIVE | Lumen |
+| → Vietnamese | Human reference (best system: GPT 5.5) | Qingqiu-MT-9B |
+
+#### Chinese (Simplified) →
+
+| Language pair | Winner (all systems) | Winner (constrained) |
+| --- | --- | --- |
+| → Japanese | Human reference (best system: Wayfinder) | Lumen, Qingqiu-MT-9B |
