@@ -6,13 +6,13 @@ nav_order: '2026'
 layout: wmt_event
 title: WMT26
 end_date: '2026-10-29'
-future_tense_opening_paragraph: The Tenth Conference on Machine Translation (<strong>WMT26</strong>)
+future_tense_opening_paragraph: The Eleventh Conference on Machine Translation (<strong>WMT26</strong>)
   will take place in Budapest, Hungary from 28 October to 29 October, 2026.
-past_tense_opening_paragraph: The Tenth Conference on Machine Translation (<strong>WMT26</strong>)
+past_tense_opening_paragraph: The Eleventh Conference on Machine Translation (<strong>WMT26</strong>)
   took place in Budapest, Hungary from 28 October to 29 October, 2026.
 name: WMT26
 id: wmt26
-description: Tenth Conference on Machine Translation
+description: Eleventh Conference on Machine Translation
 start_date: '2026-10-28'
 location: Budapest, Hungary
 organizer:
@@ -23,7 +23,7 @@ links:
 seo:
   type: Event
   name: WMT26
-  description: Tenth Conference on Machine Translation
+  description: Eleventh Conference on Machine Translation
   startDate: '2026-10-28'
   endDate: '2026-10-29'
   eventAttendanceMode: OfflineEventAttendanceMode
