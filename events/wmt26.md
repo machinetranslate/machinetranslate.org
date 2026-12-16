@@ -309,5 +309,4 @@ seo:
 | 14:45 - 15:00 | [Synthetic Slang Generation for Benchmarking Machine Translation](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.3.pdf) <br>Eric R. Bennett |
 | 15:00 - 15:15 | [Comparing Machine and Human Simultaneous Interpreting](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.30.pdf) <br>Dongpeng PAN, Kilian G. Seeber |
 | 15:15 - 15:30 | [Align, Integrate, and Fire: Efficient Token-Level Alignment for Zero-Shot SpeechLLMs](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.18.pdf) <br>Abderrahmane Issam, Yusuf Can Semerci, Jan Scholtes, Gerasimos Spanakis |
- 
-Claude finished the response
+
