@@ -19,6 +19,8 @@ It is a bullet-pointed list of news, upcoming events, calls for papers, deadline
 
 ## Recent newsletters
 
+- [December 2026](/december-2026)
+- [November 2026](/november-2026)
 - [October 2026](/october-2026)
 - [September 2026](/september-2026)
 - [August 2026](/august-2026)
