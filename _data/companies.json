@@ -2022,5 +2022,19 @@
         "tms": [
             "transifex"
         ]
+    },
+    {
+        "name": "FAS Localize",
+        "id": "fas-localize",
+        "type": [
+            "human-translation-service",
+            "technology-provider"
+        ],
+        "location": "Vietnam",
+        "founded": 2018,
+        "urls": [
+            "https://faslocalize.com",
+            "https://www.linkedin.com/company/133356825/"
+        ]
     }
 ]
