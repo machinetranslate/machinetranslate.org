@@ -20,6 +20,44 @@
   ]
   },
   {
+    "name": "IWSLT 2027",
+    "id": "iwslt-2027",
+    "description": "24th International Conference on Spoken Language Translation",
+    "calls_for_papers_deadline": "2027-04-15",
+    "start_date": "2027-08-18",
+    "end_date": "2027-08-19",
+    "location": {
+      "location": "Kyoto, Japan",
+      "online": false
+    },
+    "organizer": {
+      "type": "Organisation",
+      "name": "SIGSLT (ACL/ISCA/ELRA)",
+      "url": "https://iwslt.org/"
+    },
+    "links": [
+      "https://iwslt.org/2027/"
+    ],
+    "important_dates": [
+      {
+        "name": "Paper submission deadline",
+        "date": "2027-04-15"
+      },
+      {
+        "name": "ARR pre-reviewed paper deadline",
+        "date": "2027-06-14"
+      },
+      {
+        "name": "Notification of acceptance",
+        "date": "2027-07-07"
+      },
+      {
+        "name": "Camera-ready deadline",
+        "date": "2027-07-18"
+      }
+    ]
+  },
+  {
     "name": "EAMT 2027",
     "id": "eamt-2027",
     "description": "Conference of the European Association of Machine Translation",
