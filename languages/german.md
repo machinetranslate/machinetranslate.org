@@ -367,4 +367,31 @@ seo:
   type: Language
 
 ---
+German often combines several nouns into one word.
+For example, `Fahrkartenautomat` translates into [English](english.md) as `ticket machine`.
 
+German verbs such as `ankommen` have separable prefixes.
+In `Der Zug kommt um acht Uhr an.`, the verb and its prefix are several words apart.
+Together, `kommt` and `an` mean `arrives`.
+
+### History
+
+In 1988, Siemens launched [METAL](https://aclanthology.org/1991.mtsummit-papers.6.pdf), a [rule-based machine translation](/rule-based-machine-translation) system that translated documents from German into English.
+
+In 2016, [Google Translate](/google) introduced [neural machine translation](/neural-machine-translation) between German and English in both directions.
+
+### Direct models
+
+Some commercial systems translate directly between German and other languages without [bridging](/bridging) through English.
+
+- By 2022, [Yandex Translate](/yandex) offered direct translation from [Turkish](turkish.md) into German.
+- [Microsoft Translator](/microsoft) lets users train [direct models](https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/release-notes#direct-language-models) between German and [Spanish](spanish.md) in both directions.
+- [Omniscien Technologies](/omniscien) offers [Language Studio](https://omniscien.com/machine-translation/supported-languages/), which translates directly from [French](french.md) into German.
+
+### Datasets
+
+These open datasets include [parallel data](/parallel-data) for German.
+
+- [Europarl](https://www.statmt.org/europarl/) pairs German and English sentences from European Parliament debates.
+- The European Commission’s [DGT Translation Memory](https://joint-research-centre.ec.europa.eu/language-technology-resources/dgt-translation-memory_en) contains translations of European Union legislation.
+- [ParaCrawl](https://paracrawl.eu/releases) includes German and [Polish](polish.md) sentence pairs from multilingual websites.
