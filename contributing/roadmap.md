@@ -54,7 +54,7 @@ community_search_exclude: true
 - ~~[Russian](/russian)~~
 - ~~[Turkish](/turkish)~~
 - [Czech \[#165\]](https://github.com/machinetranslate/machinetranslate.org/issues/165)
-- [German \[#166\]](https://github.com/machinetranslate/machinetranslate.org/issues/166)
+- ~~[German](/german)~~
 - [Chinese \[#101\]](https://github.com/machinetranslate/machinetranslate.org/issues/101)
 - [Spanish \[#102\]](https://github.com/machinetranslate/machinetranslate.org/issues/102)
 - [Low-resource languages \[#167\]](https://github.com/machinetranslate/machinetranslate.org/issues/167)
